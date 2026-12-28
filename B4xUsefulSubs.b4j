@@ -3,20 +3,23 @@ Build1=Default,b4j.example
 File1=Layout1.bjl
 FileGroup1=Default Group
 Group=Default Group
-Library1=jcore
-Library2=jfx
-Library3=jxui
-Library4=javaobject
+Library1=javaobject
+Library2=jcore
+Library3=jfx
+Library4=jxui
+Library5=createhtmlpage-b4xlib
 Module1=|absolute|D:\AnywhereSoftware\B4j\aaaIDELinks\aaaIDElinks
 Module2=DesignerScriptExtensions
-Module3=Log_Utils
-Module4=NameToProperCase
-Module5=Strings
-Module6=TitleBar
+Module3=FileChooser_Utils
+Module4=Log_Map
+Module5=Log_Utils
+Module6=NameToProperCase
+Module7=Strings
+Module8=TitleBar
 NumberOfFiles=1
-NumberOfLibraries=4
-NumberOfModules=6
-Version=10.2
+NumberOfLibraries=5
+NumberOfModules=8
+Version=10.7
 @EndOfDesignText@
 #Region Project Attributes 
 	#MainFormWidth: 600

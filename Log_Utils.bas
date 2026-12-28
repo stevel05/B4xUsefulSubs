@@ -10,11 +10,7 @@ Sub Process_Globals
 End Sub
 
 'B4a / B4j
-Public Sub GetStringCharNames(Str As String) As String
-	Return GetStringCharNames2(Str,"")
-End Sub
-
-Public Sub GetStringCharNames2(Str As String, Header As String) As String
+Public Sub GetStringCharNames(Str As String, Header As String = "") As String
 	Dim SB As StringBuilder
 	SB.Initialize
 	SB.Append(" ")
@@ -138,4 +134,12 @@ Public Sub GetStackTrace(FromSubName As String,Limit As Int) As String
 	SB.Append((j - i) & " items Listed #######################")
 	SB.Append(CRLF)
 	Return SB.ToString
+End Sub
+
+'Requires Lib CreateHtmlPage-b4xlib
+Public Sub LogMapsList(MapList As List)
+	Dim HP As HTMLPage
+	HP.Initialize
+	HP.AddTable.FromMapsList(MapList,False)
+	HP.ShowPage
 End Sub
